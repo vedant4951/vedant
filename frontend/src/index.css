@@ -1,0 +1,25 @@
+@import 'leaflet/dist/leaflet.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .animate-boundary {
+    animation: boundary-glow 4s linear infinite;
+  }
+}
+
+@keyframes boundary-glow {
+  0%, 100% { border-color: #10b981; box-shadow: 0 0 15px #10b981; }
+  33% { border-color: #3b82f6; box-shadow: 0 0 15px #3b82f6; }
+  66% { border-color: #ef4444; box-shadow: 0 0 15px #ef4444; }
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
